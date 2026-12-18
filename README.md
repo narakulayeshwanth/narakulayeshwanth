@@ -1,9 +1,36 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>- Unity Bus simulator Game<br>- Improving my Data Structures & Algorithms skills<br><br>👯 I’m looking to collaborate on<br>- Open Source Projects<br>- Full-Stack Web Development Projects<br>- AI & Machine Learning Applications<br><br>🤝 I’m looking for help with<br>- Advanced Machine Learning<br>- System Design<br>- Cloud Deployment & DevOps<br><br>🌱 I’m currently learning<br>- MERN Stack Development<br>- Artificial Intelligence & Machine Learning<br>- Agile & Scrum Methodologies<br>- Data Structures and Algorithms<br><br>💬 Ask me about<br>- Java<br>- Python<br>- React.js<br>- MongoDB<br>- Git & GitHub<br><br>⚡ Fun fact<br>- I enjoy turning ideas into real-world applications and continuously learning new technologies.
-
+# 👋 I'm Yeshwanth
+### 🚀 Computer Science Student | AI & ML Enthusiast | Developer
+I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning, passionate about exploring emerging technologies and building solutions that solve real-world problems.
+I enjoy experimenting with new ideas, developing intelligent applications, and transforming concepts into practical projects. My journey revolves around continuous learning, problem-solving, and creating meaningful things through code.
+---
+### 👨‍💻 About Me
+- 🎓 Pursuing B.Tech in Computer Science & Engineering (AI & ML).
+- 🤖 Passionate about Artificial Intelligence, Machine Learning, and Generative AI.
+- 🧠 Exploring Large Language Models, Agentic AI, Retrieval-Augmented Generation, and Multi-Agent Systems.
+- 💡 Interested in building intelligent applications and innovative software solutions.
+- 🔍 Enjoy solving problems, experimenting with ideas, and learning through hands-on projects.
+- 🌱 Continuously improving my development skills and exploring new areas of technology.
+- 🎯 Aspiring to become an AI/ML Engineer and contribute to impactful technological innovations.
+---
+### 🚀 Things I've Built
+**🤖 AI Interview Coach**
+Developed an AI-powered interview preparation platform that helps candidates improve their interview performance through personalized resume analysis, ATS scoring, interview question generation, and AI-based answer evaluation.
+**📊 AI Investment Research Agent**
+Built an intelligent investment research platform that analyzes companies and generates structured research reports with INVEST, HOLD, or PASS recommendations, confidence scores, and supporting reasoning.
+**📚 AI Study Assistant**
+Created an AI-powered learning assistant that helps students understand and organize their study materials through automated summaries, interactive quizzes, and PDF-based insights.
+**📝 Online Examination System**
+Developed an online examination platform designed to simplify the examination process with separate student, teacher, and administrator functionalities, timed assessments, randomized questions, negative marking, and performance analytics.
+**🌾 Soil Fertility Assessment**
+Exploring an AI-based approach to soil fertility assessment, with a particular focus on identifying soil conditions suitable for paddy cultivation and supporting better agricultural decisions.
+---
+### 💭 My Philosophy
+"Don't just learn how things work. Build something that proves you understand them."
+I believe the best way to learn is by building, experimenting, making mistakes, and improving with every project.
+Always curious. Always building. Always learning. 🚀.
 
 ## 🌐 Socials:
-
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100009908830439)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/_.sunny_narakula._/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/narakula-yeshwanth-04b033298/)

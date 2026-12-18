@@ -1,6 +1,4 @@
-# 💫 About Me:
-
-# 👋 I'm Yeshwanth
+#  I'm Yeshwanth
 
 ### 🚀 Computer Science Student | AI & ML Enthusiast | Developer
 

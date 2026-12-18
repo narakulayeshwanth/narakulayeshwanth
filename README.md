@@ -1,9 +1,15 @@
 # 💫 About Me:
+
 # 👋 I'm Yeshwanth
+
 ### 🚀 Computer Science Student | AI & ML Enthusiast | Developer
+
 I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning, passionate about exploring emerging technologies and building solutions that solve real-world problems.
+
 I enjoy experimenting with new ideas, developing intelligent applications, and transforming concepts into practical projects. My journey revolves around continuous learning, problem-solving, and creating meaningful things through code.
+
 ---
+
 ### 👨‍💻 About Me
 - 🎓 Pursuing B.Tech in Computer Science & Engineering (AI & ML).
 - 🤖 Passionate about Artificial Intelligence, Machine Learning, and Generative AI.
@@ -14,20 +20,35 @@ I enjoy experimenting with new ideas, developing intelligent applications, and t
 - 🎯 Aspiring to become an AI/ML Engineer and contribute to impactful technological innovations.
 ---
 ### 🚀 Things I've Built
+
 **🤖 AI Interview Coach**
+
 Developed an AI-powered interview preparation platform that helps candidates improve their interview performance through personalized resume analysis, ATS scoring, interview question generation, and AI-based answer evaluation.
+
 **📊 AI Investment Research Agent**
+
 Built an intelligent investment research platform that analyzes companies and generates structured research reports with INVEST, HOLD, or PASS recommendations, confidence scores, and supporting reasoning.
+
 **📚 AI Study Assistant**
+
 Created an AI-powered learning assistant that helps students understand and organize their study materials through automated summaries, interactive quizzes, and PDF-based insights.
+
 **📝 Online Examination System**
+
 Developed an online examination platform designed to simplify the examination process with separate student, teacher, and administrator functionalities, timed assessments, randomized questions, negative marking, and performance analytics.
+
 **🌾 Soil Fertility Assessment**
+
 Exploring an AI-based approach to soil fertility assessment, with a particular focus on identifying soil conditions suitable for paddy cultivation and supporting better agricultural decisions.
+
 ---
+
 ### 💭 My Philosophy
+
 "Don't just learn how things work. Build something that proves you understand them."
+
 I believe the best way to learn is by building, experimenting, making mistakes, and improving with every project.
+
 Always curious. Always building. Always learning. 🚀.
 
 ## 🌐 Socials:
